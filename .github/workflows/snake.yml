@@ -1,0 +1,32 @@
+name: Generate contribution snake
+
+# 每天定时重新生成贡献贪吃蛇动画（GitHub Actions 的 cron 使用 UTC 时间）
+on:
+  schedule:
+    - cron: "0 1 * * *"   # 每天 UTC 01:00，即北京时间 09:00
+  workflow_dispatch:         # 允许在 Actions 页面手动触发
+
+# 生成的 SVG 需要提交回仓库，因此需要 contents 写权限
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            output/github-snake.svg
+            output/github-snake-dark.svg?palette=github-dark
+
+      - name: Push SVGs to the repository
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

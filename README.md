@@ -1,72 +1,208 @@
-# 👋 你好，我是 KKK
+<!-- ============================================================ -->
+<!--                            HEADER                            -->
+<!-- ============================================================ -->
+<div align="center">
 
-正在转向 **AI 产品**方向。我喜欢把重复的流程做成工具，也关心一个问题：
+# KKK
 
-> **AI 的输出能不能被核对、被信任，然后真正进入工作流程？**
+#### AI Product · Agent Workflow · Quality Evaluation
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=50&amp;lines=Building+AI+Products+That+Can+Be+Trusted;Separating+Generation+from+Confirmation;Turning+Ideas+into+Useful%2C+Reliable+Systems" alt="Building AI Products That Can Be Trusted; Separating Generation from Confirmation; Turning Ideas into Useful, Reliable Systems" />
+</a>
+
+<br />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-%E6%9A%82%E6%97%A0-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
+[![Email](https://img.shields.io/badge/Email-%E6%9A%82%E6%97%A0-22D3EE?style=for-the-badge&logoColor=white)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-yikunc86--code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yikunc86-code)
+
+</div>
+
+---
+
+<div align="center">
+
+### 🚀 _“让 AI 的输出能被核对、被信任，然后真正进入工作流程。”_
+
+<sub>Building AI whose output can be verified, trusted, and put to work.</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+## 👋 Who I Am
+
+我是 **KKK**，正在转向 **AI 产品**方向。
 
 模型能生成很漂亮的内容，但生成只是第一步。我更在意的是生成之后的事：怎么发现错误、怎么让人快速确认、怎么保证不确定的东西不会悄悄流进正式结果里。
 
----
+当前专注于 **AI 产品原型落地**，并持续探索 **Agent 在日常工作流中的提效方式**。
+
+</td>
+<td width="40%" valign="top">
 
 ## ⚡ At a Glance
 
 ```yaml
 name: KKK
-role: AI 产品方向
-focus: AI Agent · 工作流自动化 · 质量评测
-toolkit: Python · LangGraph · SQLite · Streamlit
-learning: Agent 评测方法 · 人工确认流程设计 · 长文本上下文管理
+role: AI Product
+school: 【暂无】
+major: 【暂无】
+class: 【暂无】
+program: 【暂无】
+focus: AI Products · Agent Workflows
 location: Beijing, China
 ```
 
----
-
-## 📌 精选项目
-
-### MeetFlow · 会议纪要审核 Agent
-
-个人项目 · 2026.12
-
-把「生成」和「确认」分开：模型只产出候选事项，每条关联原文段落，经过审核、修正和人工确认后，才成为正式纪要。
-
-- 用 LangGraph 编排「提取 → 审核 → 查证 → 修正 → 人工确认」，修正最多两轮，不收敛就交给用户
-- 用户会后补充的内容单独标记来源，不与会议事实混淆
-- 24 项离线测试覆盖证据校验、修正范围、中断恢复
-- 真实模型运行中发现「日期被自行换算」的问题，正在改进
-
-> 这是一个还在迭代中的项目。目前完成了流程验证，效果对照和用户试用尚未进行。
+</td>
+</tr>
+</table>
 
 ---
 
-## 🔭 正在做什么
+## 🎮 Now Building — 【暂无】
 
-| | |
-|---|---|
-| 🛠️ **在做** | 把 MeetFlow 从原型推进到可评测：建立标注样本，对比单次生成与 Agent 流程的错误率和成本 |
-| 🌱 **在学** | Agent 评测方法、LLM-as-a-judge 的人工校准、长文本上下文管理 |
-| 💭 **在想** | 什么问题该交给模型，什么问题必须写成规则；如何让 AI 的错误更容易被人发现 |
+<div align="center">
 
----
+【暂无】
 
-## 🧰 技术栈
+</div>
 
-**语言与工具**　Python · SQL · Git · Markdown
-
-**AI 与数据**　LangGraph · Pydantic · OpenAI 兼容接口 · SQLite
-
-**应用与交付**　Streamlit · FastAPI · uv · pytest
-
-**产品方法**　需求梳理 · 流程拆解 · 指标口径 · 人工确认流程设计
+【暂无】
 
 ---
 
-## 📝 我怎么看待 AI 产品
+## 🔭 Currently Building & Learning
 
-- **指标要有分母。** 说「提升了 30%」之前，先说清楚从多少到多少、怎么测的。
-- **采纳不等于结果。** 用户点了确认，不代表事情真的被做好了。
-- **知道什么不该交给模型。** 格式、计数、权限这类确定性问题，用代码处理更可靠。
-- **系统指标要翻译成用户指标。** 截断率、召回率是中间量，用户关心的是少做了什么、多得到了什么。
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛠️ Building
+
+- 将 **AI 产品原型**推进为可评测、可迭代的真实项目
+- 探索 **Agent** 在日常工作流中的提效路径
+- 构建可靠、可解释、可验证的 AI 决策工作流
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 Learning & Exploring
+
+- **Agent Orchestration** 与工具调用边界
+- **Context Engineering** 与长文本处理
+- AI 服务可靠性、评测与人工校准
+- 人工确认流程与状态恢复设计
+
+</td>
+</tr>
+</table>
 
 ---
 
-<sub>页面结构参考了 <a href="https://github.com/Leizhidong-creator">@Leizhidong-creator</a> 的主页，内容为本人真实情况。感谢开源社区的分享精神。</sub>
+## 🧰 Tech Stack
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="58" height="58" alt="Python" title="Python" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="58" height="58" alt="Git" title="Git" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="58" height="58" alt="SQLite" title="SQLite" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="58" height="58" alt="pytest" title="pytest" />
+</div>
+
+<br />
+
+<table align="center">
+<tr>
+<td align="right" width="190"><b>🧠 Languages & Core</b></td>
+<td>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" width="48" height="48" alt="Markdown" title="Markdown" />
+</td>
+</tr>
+<tr>
+<td align="right"><b>🤖 AI & Backend</b></td>
+<td>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="48" height="48" alt="SQLite" title="SQLite" />
+</td>
+</tr>
+<tr>
+<td align="right"><b>🎨 Frontend & Delivery</b></td>
+<td>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" title="Streamlit" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 Selected Work & Achievements
+
+| 🔗 Repository | 🏅 Achievement | 🛠️ My Contribution |
+|:---|:---:|:---|
+| 【暂无】 | 【暂无】 | 【暂无】 |
+| 【暂无】 | 【暂无】 | 【暂无】 |
+
+---
+
+## 📌 Featured Projects
+
+<div align="center">
+
+【暂无】
+
+</div>
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yikunc86-code&amp;theme=github_dark" width="100%" alt="KKK GitHub activity overview" />
+
+<br />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yikunc86-code&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=22D3EE" height="180" alt="Most used languages across public repositories" />
+
+</div>
+
+---
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yikunc86-code/yikunc86-code/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yikunc86-code/yikunc86-code/output/github-snake.svg" />
+  <img alt="KKK's contribution graph animated as a snake" src="https://raw.githubusercontent.com/yikunc86-code/yikunc86-code/output/github-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+## 一起创造有价值的 AI
+
+如果你也在构思一个真正有用的 AI 产品，或者正在探索 Agent 在工作场景中的落地，欢迎交流。
+
+**Have an idea for a useful AI product? Let's talk.**
+
+[Portfolio](#) · [Email](#) · [GitHub](https://github.com/yikunc86-code)
+
+<br />
+
+<sub>Made with curiosity, creativity, and a commitment to useful AI.</sub>
+
+</div>
