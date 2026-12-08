@@ -49,10 +49,8 @@
 ```yaml
 name: KKK
 role: AI Product
-school: 【暂无】
-major: 【暂无】
-class: 【暂无】
-program: 【暂无】
+school: 中央财经大学
+major: 管理学
 focus: AI Products · Agent Workflows
 location: Beijing, China
 ```
